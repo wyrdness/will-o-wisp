@@ -1,10 +1,8 @@
 {
-  "category": "ATMOSPHERIC_PHENOMENON",
-
   "meta": {
     "version": "1.0.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-01-14",
+    "last_updated": "2026-02-13",
     "repository": "https://github.com/wyrdness/will-o-wisp",
     "maintainers": [
       {
@@ -18,444 +16,111 @@
       "content": "CC-BY-4.0"
     }
   },
-
   "phenomenon": {
     "id": "will-o-wisp",
     "name": "Will-o'-Wisp",
-    "aliases": [
-      {
-        "name": "Ignis Fatuus",
-        "language": "Latin",
-        "meaning": "foolish fire"
-      },
-      {
-        "name": "Jack-o'-Lantern",
-        "region": "England/Ireland",
-        "meaning": "Jack's lantern"
-      },
-      {
-        "name": "Corpse Candles",
-        "region": "Wales/England"
-      },
-      {
-        "name": "Spook Lights",
-        "region": "North America"
-      },
-      {
-        "name": "Aleya",
-        "region": "India",
-        "meaning": "marsh ghost-light"
-      },
-      {
-        "name": "Chir Batti",
-        "region": "Pakistan/India",
-        "meaning": "ghost light"
-      },
-      {
-        "name": "Hinkypunk",
-        "region": "Southwest England"
-      }
-    ],
-    "category": "ATMOSPHERIC_PHENOMENON",
-    "subcategory": "Light phenomenon",
+    "aliases": [],
+    "category": "OF_UNEXPLAINED_LIGHTS",
+    "subcategory": "| Description | Status |",
     "tags": [
-      "atmospheric",
-      "light",
-      "marsh",
-      "swamp",
-      "bioluminescence",
       "folklore",
-      "mostly-explained",
-      "global-phenomenon"
+      "mythology"
     ],
-    "status": "mostly-explained",
+    "status": "documented",
     "description": {
-      "summary": "Mysterious lights seen over bogs, swamps, and marshes at night. A global phenomenon with various cultural interpretations, mostly explained by natural gas combustion but some cases remain unexplained.",
-      "full": "Will-o'-wisps are mysterious floating lights observed over bogs, swamps, marshes, and other wetlands at night. Described as hovering, flickering lights in blue, yellow, or green hues, these phenomena have been reported worldwide for centuries under various names: ignis fatuus (foolish fire), jack-o'-lantern, corpse candles, aleya, and many others. Historically, folklore claimed these lights led travelers astray into dangerous bogs, and they were variously attributed to fairies, lost souls, ghosts, or treasure markers. Modern science attributes most will-o'-wisps to the spontaneous ignition of methane and phosphine gases from decaying organic matter in marshes, a phenomenon known as 'marsh gas.' Other explanations include bioluminescence and St. Elmo's fire. While the marsh gas theory explains many sightings, some modern reports of anomalous lights in wetlands remain unexplained, keeping the phenomenon partially mysterious."
+      "summary": "Will-o'-wisps are mysterious floating lights observed over bogs, swamps, marshes, and other wetlands at night.",
+      "full": "Will-o'-wisps are mysterious floating lights observed over bogs, swamps, marshes, and other wetlands at night. Described as hovering, flickering lights in blue, yellow, or green hues, these phenomena have been reported worldwide for centuries under various names: ignis fatuus (foolish fire), jack-o'-lantern, corpse candles, aleya, and many others. Historically, folklore claimed these lights led travelers astray into dangerous bogs, and they were variously attributed to fairies, lost souls, ghosts, or treasure markers. Modern science attributes most will-o'-wisps to the spontaneous ignition of methane and phosphine gases from decaying organic matter in marshes, a phenomenon known as \\\"marsh gas.\\\" Other explanations include bioluminescence and St. Elmo's fire. While the marsh gas theory explains many sightings, some modern reports of anomalous lights in wetlands remain unexplained, keeping the phenomenon partially mysterious."
     },
     "etymology": {
-      "origin": "English folk name, personifying the light as 'Will with the wisp (torch)'",
-      "meaning": "Will (common name) + wisp (handful of burning straw used as torch)",
-      "first_use": "Documented in folklore for centuries"
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
     }
   },
-
   "classification": {
     "taxonomy": {
-      "category": "ATMOSPHERIC_PHENOMENON",
-      "type": "Light phenomenon",
-      "subtype": "Natural luminescence",
-      "variant": "Global"
+      "category": "OF_UNEXPLAINED_LIGHTS",
+      "type": "| Description | Status |",
+      "subtype": "Unknown",
+      "variant": "Unknown"
     },
-    "related_phenomena": [
-      {
-        "id": "ball-lightning",
-        "name": "Ball Lightning",
-        "relationship": "similar",
-        "description": "Another unexplained atmospheric light phenomenon"
-      },
-      {
-        "id": "ghost-lights",
-        "name": "Ghost Lights",
-        "relationship": "similar",
-        "description": "Mysterious lights seen in various locations"
-      },
-      {
-        "id": "ufos",
-        "name": "UFOs",
-        "relationship": "confused-with",
-        "description": "Some UFO reports may be will-o'-wisps"
-      }
-    ]
+    "related_phenomena": []
   },
-
   "characteristics": {
     "physical": {
-      "size": {
-        "description": "Varies from small flame-like to large glowing spheres",
-        "confidence": "medium"
-      },
-      "coloration": [
-        "blue",
-        "yellow",
-        "green",
-        "white",
-        "orange"
-      ],
-      "features": [
-        {
-          "feature": "Floating appearance",
-          "description": "Hovers above ground, typically over water or marshland",
-          "frequency": "always"
-        },
-        {
-          "feature": "Flickering",
-          "description": "Light flickers and dances, not steady",
-          "frequency": "common"
-        },
-        {
-          "feature": "Movement",
-          "description": "Appears to move or retreat when approached",
-          "frequency": "common"
-        },
-        {
-          "feature": "Low altitude",
-          "description": "Typically appears at low altitude over wetlands",
-          "frequency": "always"
-        }
-      ],
-      "morphology": "Ethereal light without solid form. Appears as flame-like or spherical luminescence."
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
     },
     "abilities": [],
     "behavior": {
-      "activity_period": "nocturnal",
-      "disposition": "neutral",
-      "social_structure": "solitary or multiple",
-      "habitat_preference": [
-        "bogs",
-        "swamps",
-        "marshes",
-        "wetlands",
-        "graveyards",
-        "moors"
-      ],
-      "patterns": [
-        "Appears in damp, marshy areas",
-        "More common in summer/autumn",
-        "Seems to retreat when pursued",
-        "Associated with decaying organic matter"
-      ]
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
     }
   },
-
   "distribution": {
     "range": {
-      "description": "Worldwide phenomenon reported across all continents with wetlands",
-      "continents": ["Europe", "Asia", "North America", "South America", "Africa", "Australia"],
-      "countries": ["Numerous"],
-      "regions": [
-        "Wetlands globally",
-        "English marshes",
-        "Scottish moors",
-        "Indian marshes",
-        "Pakistani wetlands",
-        "North American swamps"
-      ]
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
     },
-    "hotspots": [
-      {
-        "name": "English Fens",
-        "location": {
-          "description": "Wetland areas of Eastern England",
-          "country": "United Kingdom",
-          "region": "East Anglia",
-          "coordinates": {
-            "latitude": 52.5,
-            "longitude": 0.2,
-            "precision": "regional"
-          }
-        },
-        "sighting_count": 1000,
-        "peak_period": "Historical-present",
-        "notes": "Traditional will-o'-wisp territory with extensive folklore"
-      },
-      {
-        "name": "Banni Grasslands",
-        "location": {
-          "description": "Marshy region of Gujarat",
-          "country": "India/Pakistan",
-          "region": "Gujarat/Sindh",
-          "coordinates": {
-            "latitude": 23.8,
-            "longitude": 69.9,
-            "precision": "regional"
-          }
-        },
-        "sighting_count": 500,
-        "peak_period": "Ongoing",
-        "notes": "Known for 'chir batti' lights"
-      }
-    ],
+    "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Ancient",
+        "date": "Unknown",
         "circa": true,
-        "source": "Folklore and historical texts from multiple cultures"
-      },
-      "peak_activity_periods": [
-        {
-          "period": "Historical",
-          "description": "Extensively documented in pre-industrial era"
-        },
-        {
-          "period": "Present",
-          "description": "Still reported in wetland areas worldwide"
-        }
-      ],
-      "seasonal_patterns": "More common in warmer months when marsh gas production increases"
+        "source": "Traditional folklore"
+      }
     }
   },
-
   "history": {
     "origins": {
-      "cultural_roots": "Universal phenomenon recognized across cultures with local interpretations",
-      "earliest_accounts": "Ancient folklore and historical texts reference mysterious marsh lights",
-      "folklore_connections": "Connected to fairies, ghosts, lost souls, treasure markers, and malevolent spirits across cultures"
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
     },
-    "timeline": [
-      {
-        "date": "Ancient",
-        "event": "Folklore traditions established",
-        "significance": "Various cultures develop explanations for marsh lights",
-        "source": "Multiple cultural folklore traditions"
-      },
-      {
-        "date": "Medieval",
-        "event": "European documentation",
-        "significance": "Extensive folklore in British Isles about ignis fatuus",
-        "source": "Historical texts"
-      },
-      {
-        "date": "1596",
-        "event": "Ludwig Lavater's writings",
-        "significance": "Early systematic documentation of the phenomenon",
-        "source": "Of Ghostes and Spirites Walking by Nyght"
-      },
-      {
-        "date": "1730s",
-        "event": "Marsh gas theory proposed",
-        "significance": "Scientists begin attributing lights to natural gas combustion",
-        "source": "Scientific literature"
-      },
-      {
-        "date": "1980s-present",
-        "event": "Modern research",
-        "significance": "Detailed studies of marsh gas, bioluminescence, and other natural explanations",
-        "source": "Scientific journals"
-      }
-    ],
-    "modern_era": "While marsh gas theory explains most historical will-o'-wisp reports, the phenomenon is still occasionally observed. Modern sightings are investigated using scientific methods, and most are attributed to natural causes, though some unexplained cases persist."
+    "timeline": []
   },
-
   "sightings": {
     "statistics": {
-      "total_documented": 10000,
-      "verified": 5000,
-      "disputed": 3000,
-      "debunked": 2000,
-      "date_range": {
-        "earliest": "Ancient",
-        "latest": "2026"
-      }
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
     },
     "notable": [],
     "database_path": "./sightings/"
   },
-
   "evidence": {
-    "physical": [
-      {
-        "id": "marsh-gas-samples",
-        "type": "chemical analysis",
-        "name": "Marsh gas composition",
-        "description": "Methane and phosphine gas detected in wetlands where will-o'-wisps reported",
-        "status": "verified",
-        "analysis": "Chemical analysis confirms presence of combustible gases in marsh environments",
-        "source": "Multiple scientific studies"
-      }
-    ],
-    "photographic": [
-      {
-        "id": "modern-light-photos",
-        "type": "photographs",
-        "name": "Modern photographs of marsh lights",
-        "description": "Various photographs of unexplained lights over wetlands",
-        "status": "disputed",
-        "analysis": "Some photographs show genuine atmospheric phenomena, others are lens flares or other artifacts"
-      }
-    ],
+    "physical": [],
+    "photographic": [],
     "video": [],
     "audio": [],
     "trace": []
   },
-
   "theories": {
-    "paranormal": [
-      {
-        "name": "Fairies/Spirits",
-        "description": "Lights are fairies or nature spirits leading travelers astray",
-        "proponents": ["Traditional folklore"],
-        "evidence_cited": ["Historical accounts", "Folklore traditions"]
-      },
-      {
-        "name": "Lost Souls",
-        "description": "Spirits of the dead unable to find rest",
-        "proponents": ["Various cultural traditions"],
-        "evidence_cited": ["Association with graveyards", "Folklore"]
-      },
-      {
-        "name": "Treasure Markers",
-        "description": "Lights indicate buried treasure",
-        "proponents": ["Folk belief"],
-        "evidence_cited": ["Traditional stories"]
-      }
-    ],
-    "scientific": [
-      {
-        "name": "Marsh Gas Combustion",
-        "description": "Spontaneous ignition of methane and phosphine gases from decaying organic matter",
-        "proponents": ["Mainstream science"],
-        "evidence_cited": ["Chemical analysis of marsh gases", "Laboratory reproduction of phenomenon", "Correlation with wetland environments"]
-      },
-      {
-        "name": "Bioluminescence",
-        "description": "Light-producing organisms such as fungi or bacteria",
-        "proponents": ["Some researchers"],
-        "evidence_cited": ["Bioluminescent organisms in wetlands"]
-      },
-      {
-        "name": "St. Elmo's Fire",
-        "description": "Electrical discharge phenomenon in humid environments",
-        "proponents": ["Some scientists"],
-        "evidence_cited": ["Electrical activity in atmosphere"]
-      },
-      {
-        "name": "Chemiluminescence",
-        "description": "Chemical reactions producing light without heat",
-        "proponents": ["Researchers"],
-        "evidence_cited": ["Chemical processes in marshes"]
-      }
-    ],
-    "skeptical": [
-      {
-        "name": "Misidentification",
-        "description": "Distant lights from human sources misidentified",
-        "proponents": ["Skeptics"],
-        "evidence_cited": ["Modern artificial lighting", "Vehicle headlights"]
-      }
-    ]
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
   },
-
   "cultural": {
     "folklore": {
-      "traditions": [
-        "British Isles: Fairies or malevolent spirits",
-        "Irish: Jack-o'-lantern from Stingy Jack legend",
-        "Welsh: Corpse candles predicting death",
-        "Scandinavian: Lyktgubbe (lantern man)",
-        "German: Irrlichter (wandering lights)",
-        "Indian: Aleya/Chir batti as marsh ghosts"
-      ],
-      "stories": [
-        "Stingy Jack condemned to wander with a burning coal in a turnip",
-        "Will the Smith, a wicked blacksmith cursed to haunt marshes",
-        "Lights leading travelers into bogs to their death"
-      ],
-      "beliefs": "Across cultures, will-o'-wisps were seen as dangerous, deceptive, or omens. Some traditions viewed them as helpful guides."
-    },
-    "indigenous": {
-      "cultures": [
-        "Various European folk traditions",
-        "Indian and Pakistani traditions",
-        "Southeast Asian folklore"
-      ],
-      "significance": "Integral part of folklore explaining natural phenomena and warning of dangers",
-      "sensitivity_note": "Folklore traditions should be presented in cultural context",
-      "respect_guidelines": "Acknowledge cultural significance while presenting scientific explanations"
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
     },
     "popular_culture": {
-      "literature": [
-        "Numerous fantasy novels featuring will-o'-wisps",
-        "Gothic literature",
-        "Folklore collections"
-      ],
-      "film_tv": [
-        "Disney's Brave (2012) - featured prominently",
-        "Various fantasy and horror films"
-      ],
-      "games": [
-        "Dungeons & Dragons (monster)",
-        "World of Warcraft",
-        "Numerous fantasy games"
-      ],
-      "other": [
-        "Halloween decorations",
-        "Fantasy art",
-        "Jack-o'-lantern tradition evolved from Irish folklore"
-      ]
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
     }
   },
-
   "research": {
-    "researchers": [
-      {
-        "name": "Various atmospheric scientists",
-        "contribution": "Study of marsh gas and atmospheric phenomena"
-      },
-      {
-        "name": "Folklorists",
-        "contribution": "Documentation of cultural traditions and beliefs"
-      }
-    ],
+    "researchers": [],
     "organizations": [],
-    "ongoing_studies": "Atmospheric scientists continue to study natural light phenomena in wetland environments. Some unexplained modern reports are investigated."
+    "ongoing_studies": "None documented"
   },
-
-  "sources": [
-    {
-      "id": "minnaert-1993",
-      "type": "book",
-      "title": "Light and Color in the Outdoors",
-      "authors": ["M. Minnaert"],
-      "publication": "Springer",
-      "date": "1993",
-      "isbn": "978-0387979359"
-    },
-    {
-      "id": "folklore-collections",
-      "type": "various",
-      "title": "Various folklore collections from British Isles, India, and other regions",
-      "date": "Various"
-    }
-  ]
+  "sources": []
 }
