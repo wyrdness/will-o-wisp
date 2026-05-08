@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/will-o-wisp",
     "maintainers": [
       {
@@ -16,111 +16,374 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "will-o-wisp",
-    "name": "Will-o'-Wisp",
-    "aliases": [],
-    "category": "OF_UNEXPLAINED_LIGHTS",
-    "subcategory": "| Description | Status |",
+    "name": "Will-o'-the-Wisp",
+    "aliases": [
+      { "name": "Ignis fatuus", "language": "Latin", "meaning": "'Foolish fire'" },
+      { "name": "Jack-o'-Lantern", "region": "British Isles and North America" },
+      { "name": "Friar's Lantern", "region": "England" },
+      { "name": "Hinkypunk", "region": "South-west England" },
+      { "name": "Irrlicht", "language": "German", "region": "Germany" },
+      { "name": "Irrwisch", "language": "German", "region": "Germany" },
+      { "name": "Feu follet", "language": "French", "region": "France and French-speaking Canada" },
+      { "name": "Aleya", "language": "Bengali", "region": "Bengal (India / Bangladesh)" },
+      { "name": "Chir batti", "region": "Banni grasslands of Kutch, India" },
+      { "name": "Min Min light", "region": "Outback Australia" },
+      { "name": "Corpse candle", "language": "English", "region": "Wales / British Isles", "meaning": "Light foretelling a death" }
+    ],
+    "category": "ATMOSPHERIC_PHENOMENON",
+    "subcategory": "Anomalous nocturnal light",
     "tags": [
+      "atmospheric",
+      "swamp",
+      "marsh",
+      "bog",
       "folklore",
-      "mythology"
+      "light-phenomenon",
+      "ignis-fatuus",
+      "nocturnal"
     ],
     "status": "documented",
     "description": {
-      "summary": "Will-o'-wisps are mysterious floating lights observed over bogs, swamps, marshes, and other wetlands at night.",
-      "full": "Will-o'-wisps are mysterious floating lights observed over bogs, swamps, marshes, and other wetlands at night. Described as hovering, flickering lights in blue, yellow, or green hues, these phenomena have been reported worldwide for centuries under various names: ignis fatuus (foolish fire), jack-o'-lantern, corpse candles, aleya, and many others. Historically, folklore claimed these lights led travelers astray into dangerous bogs, and they were variously attributed to fairies, lost souls, ghosts, or treasure markers. Modern science attributes most will-o'-wisps to the spontaneous ignition of methane and phosphine gases from decaying organic matter in marshes, a phenomenon known as \\\"marsh gas.\\\" Other explanations include bioluminescence and St. Elmo's fire. While the marsh gas theory explains many sightings, some modern reports of anomalous lights in wetlands remain unexplained, keeping the phenomenon partially mysterious."
+      "summary": "A faint, drifting nocturnal light reported above bogs, marshes, and graveyards. Long woven into folklore as fairy lights, ghost candles, or treasure markers, and chiefly explained by modern science as the spontaneous combustion of swamp gases (methane, phosphine, diphosphane).",
+      "full": "Will-o'-the-wisp (Latin ignis fatuus, 'foolish fire') is the umbrella term for a class of pale, flickering lights reported to drift above wetlands at night. The phenomenon is attested across the British Isles, continental Europe, the Americas, India, and Australia under many regional names — jack-o'-lantern, friar's lantern, hinkypunk, Irrlicht, feu follet, aleya, chir batti, and the Australian Min Min light. In folklore the lights are widely interpreted as fairies, ghosts of unbaptised infants, the souls of the dead, or markers of buried treasure. They were said to lead unwary travellers off paths and into mires, drowning or stranding them. Scientific explanation begins with Alessandro Volta's 1776 proposal that natural electrical discharge could ignite methane (CH₄) released from rotting marsh organic matter; a sustained experimental literature (notably Major Louis Blesson's field work of 1832–33, and Alan A. Mills's 'cold flame' experiments c. 2000) supports a chemical-luminescence explanation involving methane in combination with the spontaneously flammable phosphorus compounds phosphine (PH₃) and diphosphane (P₂H₄). Sightings have become much rarer with the drainage of historic wetlands such as the English Fens, but anomalous lights with no obvious wetland source — including the Australian Min Min light and the Hessdalen lights of Norway — remain incompletely explained."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "English; 'will' is a personal name (from a folkloric character 'Will of the Wisp') and 'wisp' is a bundle of straw or twigs used as a torch.",
+      "meaning": "Literally 'Will with the torch' — the spectral lantern-bearer of folklore. The Latin equivalent ignis fatuus means 'foolish/fool's fire'.",
+      "first_use": "English ignis fatuus attested from the 16th century; 'will-o'-the-wisp' attested in English from the 17th century."
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "OF_UNEXPLAINED_LIGHTS",
-      "type": "| Description | Status |",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "ATMOSPHERIC_PHENOMENON",
+      "type": "Anomalous light",
+      "subtype": "Marsh / wetland luminescence",
+      "variant": "Global; many regional names"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "min-min-light", "name": "Min Min Light", "relationship": "regional_variant", "description": "Australian outback drifting light" },
+      { "id": "hessdalen-lights", "name": "Hessdalen Lights", "relationship": "similar", "description": "Norwegian valley light phenomenon, partially explained by ionised dust and natural batteries" },
+      { "id": "marfa-lights", "name": "Marfa Lights", "relationship": "similar", "description": "West Texas anomalous lights" },
+      { "id": "st-elmos-fire", "name": "St. Elmo's Fire", "relationship": "related", "description": "Atmospheric corona discharge with similar 'fool's fire' historical naming" },
+      { "id": "fairy-lights", "name": "Fairy lights / corpse candles", "relationship": "related", "description": "Folkloric category encompassing similar lights in Welsh and Irish tradition" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["pale blue", "yellow", "yellow-green", "white"],
+      "features": [
+        { "feature": "Faint flickering glow", "description": "Soft, low-intensity luminance; not bright enough to read by", "frequency": "always" },
+        { "feature": "Hovering / drifting", "description": "Lights typically hover a short distance above the ground or water and drift slowly", "frequency": "always" },
+        { "feature": "Apparent recession", "description": "Witnesses commonly describe the light retreating as they advance, an effect partially explained by changes in viewing geometry over uneven wetland", "frequency": "common" },
+        { "feature": "Occurrence over wetland", "description": "Strongly clustered over bogs, marshes, river-meadows, and graveyards on still, damp nights", "frequency": "common" }
+      ],
+      "morphology": "A small, diffuse source of cool light, usually compared to a candle or lantern flame."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Self-ignition over wetland", "description": "Best-supported scientific account: spontaneous combustion of phosphine/diphosphane in air ignites methane released from decomposing organic matter", "frequency": "common", "evidence_level": "documented" },
+      { "ability": "'Cold flame' luminescence", "description": "Alan A. Mills (c. 2000) proposed pre-combustion 'cold flame' luminescence of certain organic compounds as an alternative or complementary mechanism", "frequency": "occasional", "evidence_level": "documented" },
+      { "ability": "Apparent intelligent retreat", "description": "Folkloric attribute of leading travellers astray; partly explicable as parallax against featureless terrain", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "neutral",
+      "social_structure": "solitary",
+      "habitat_preference": [
+        "peat bogs",
+        "marshes and swamps",
+        "wet meadows and river floodplains",
+        "graveyards and disturbed ground",
+        "still, damp, windless nights"
+      ],
+      "diet": "Not applicable",
+      "patterns": [
+        "Most often seen on still, humid nights with no wind",
+        "Concentrated in lowland organic-rich wetlands",
+        "Reports decline sharply where wetlands are drained (e.g. the English Fens)"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Reported worldwide wherever organic-rich wetlands or bogs occur, with strong concentrations in the British Isles, north-western Europe, North America, the Indian subcontinent, and Australia.",
+      "continents": ["Europe", "North America", "Asia", "Australia", "South America", "Africa"],
+      "countries": [
+        "United Kingdom",
+        "Ireland",
+        "France",
+        "Germany",
+        "Netherlands",
+        "Norway",
+        "Sweden",
+        "United States",
+        "Canada",
+        "India",
+        "Bangladesh",
+        "Japan",
+        "Australia"
+      ],
+      "regions": [
+        "English Fens",
+        "Welsh marshes",
+        "Irish bogs",
+        "Louisiana bayous",
+        "Florida Everglades",
+        "Banni grasslands (Kutch, India)",
+        "West Bengal river deltas",
+        "Australian outback"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "English Fens (historic)",
+        "location": {
+          "description": "East Anglian Fenland",
+          "country": "United Kingdom",
+          "region": "East of England"
+        },
+        "peak_period": "Pre-19th century, before extensive drainage",
+        "notes": "Historically a hotbed of will-o'-the-wisp sightings; reports collapsed after Fen drainage"
+      },
+      {
+        "name": "Banni grasslands",
+        "location": {
+          "description": "Banni grasslands",
+          "country": "India",
+          "region": "Kutch, Gujarat"
+        },
+        "peak_period": "Ongoing",
+        "notes": "Locally known as Chir Batti; lights reported regularly by herders and border patrols"
+      },
+      {
+        "name": "Min Min country",
+        "location": {
+          "description": "Channel Country",
+          "country": "Australia",
+          "region": "Outback Queensland"
+        },
+        "peak_period": "Late 19th century–present",
+        "notes": "Min Min light reports concentrated near the abandoned Min Min Hotel area"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "Antiquity",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Greco-Roman, Norse, and East Asian premodern references to wetland fires; ignis fatuus widespread in medieval European writing"
+      },
+      "peak_activity_periods": [
+        { "period": "Pre-1850", "description": "Heyday of European reports, before large-scale wetland drainage" },
+        { "period": "1776–1833", "description": "Foundational scientific era — Volta's hypothesis and Blesson's field experiments" },
+        { "period": "1990s–present", "description": "Renewed laboratory and theoretical work on cold flames, phosphine ignition, and microscale ignition mechanisms" }
+      ],
+      "seasonal_patterns": "More commonly reported in warm, damp seasons (late summer / early autumn in temperate latitudes), when biogenic gas production peaks."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Pan-cultural folkloric category for unexplained nocturnal wetland lights, integrated with local beliefs about fairies, ghosts, and unbaptised souls.",
+      "earliest_accounts": "Greco-Roman authors describe wetland fires; ignis fatuus is a stock medieval European reference. The English term 'will-o'-the-wisp' is in use from the 17th century.",
+      "folklore_connections": "In British and Welsh folklore the lights are 'corpse candles' that foretell death; in Slavic tradition they are the souls of unbaptised infants; in Latin American folklore they appear as luz mala or candileja."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1776", "event": "Alessandro Volta proposes that ignis fatuus is the result of natural electrical discharge igniting methane from decaying marsh material", "significance": "Foundational scientific hypothesis", "source": "Wikipedia, 'Will-o'-the-wisp'" },
+      { "date": "1832", "event": "Major Louis Blesson begins systematic field experiments on ignis fatuus, confirming gas-ignition origins", "significance": "First sustained experimental field study", "source": "Wikipedia, 'Will-o'-the-wisp'" },
+      { "date": "2000", "event": "Alan A. Mills publishes the 'cold flame' hypothesis: pre-combustion luminescent halos at sub-ignition temperatures", "significance": "Refinement of the chemistry beyond simple methane combustion", "source": "Wikipedia, 'Will-o'-the-wisp'" },
+      { "date": "2008", "event": "Luigi Garlaschelli and Paolo Boschetti reproduce glowing flames in the laboratory by mixing phosphine with air", "significance": "Strong experimental support for phosphine-ignition models", "source": "Wikipedia, 'Will-o'-the-wisp'" },
+      { "date": "2025", "event": "Xia et al. publish a study in PNAS proposing 'microlightning' between microbubbles as a candidate ignition mechanism for marsh gases", "significance": "Most recent peer-reviewed contribution to the chemistry", "source": "Wikipedia, 'Will-o'-the-wisp'; Xia et al. (2025), Proceedings of the National Academy of Sciences" }
+    ],
+    "modern_era": "Will-o'-the-wisp sightings have become much rarer due to extensive drainage of bogs and marshes. The phenomenon survives in folklore, in regional anomalous-light cases (Min Min, Marfa, Hessdalen), and as a continuing research topic in atmospheric chemistry."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "antiquity", "latest": "2025" }
     },
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "will-o-wisp-evidence-volta-1776",
+        "type": "scientific paper",
+        "name": "Volta's electrical-ignition hypothesis (1776)",
+        "date": "1776",
+        "description": "Alessandro Volta's foundational hypothesis that natural electrical discharge ignites methane in marshes.",
+        "status": "verified",
+        "analysis": "Anchors the modern chemical understanding of ignis fatuus.",
+        "source": "Wikipedia, 'Will-o'-the-wisp'"
+      },
+      {
+        "id": "will-o-wisp-evidence-blesson",
+        "type": "scientific report",
+        "name": "Blesson field experiments (1832–33)",
+        "date": "1832",
+        "description": "Major Louis Blesson's systematic 1832–33 field experiments confirming gas-ignition origins for ignis fatuus.",
+        "status": "verified",
+        "analysis": "Earliest extensive empirical study of the phenomenon.",
+        "source": "Wikipedia, 'Will-o'-the-wisp'"
+      },
+      {
+        "id": "will-o-wisp-evidence-mills-2000",
+        "type": "scientific paper",
+        "name": "Mills 'cold flame' hypothesis (2000)",
+        "date": "2000",
+        "description": "Alan A. Mills's proposal that 'cold flame' pre-combustion luminescence may explain a subset of will-o'-the-wisp sightings.",
+        "status": "disputed",
+        "analysis": "Adds a complementary chemical mechanism to the methane / phosphine model.",
+        "source": "Wikipedia, 'Will-o'-the-wisp'"
+      },
+      {
+        "id": "will-o-wisp-evidence-garlaschelli-2008",
+        "type": "scientific paper",
+        "name": "Garlaschelli & Boschetti phosphine experiments (2008)",
+        "date": "2008",
+        "description": "Laboratory reproduction of glowing phosphine-air flames consistent with classic ignis fatuus reports.",
+        "status": "verified",
+        "analysis": "Replicable bench-scale support for phosphine-driven ignition models.",
+        "source": "Wikipedia, 'Will-o'-the-wisp'"
+      },
+      {
+        "id": "will-o-wisp-evidence-xia-2025",
+        "type": "scientific paper",
+        "name": "Xia et al., 'Microlightning' ignition (PNAS, 2025)",
+        "date": "2025",
+        "description": "Proposed mechanism in which microscale lightning between gas microbubbles ignites marsh gas plumes.",
+        "status": "verified",
+        "analysis": "Most recent peer-reviewed contribution to ignis fatuus chemistry.",
+        "source": "Xia et al. (2025), Proceedings of the National Academy of Sciences"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Spirits of the dead / corpse candles",
+        "description": "The lights are spirits of the unbaptised dead, recently departed souls, or omens of impending death; in Welsh folklore they are 'corpse candles'.",
+        "proponents": ["Folk traditions across the British Isles, Slavic Europe, and Latin America"],
+        "evidence_cited": ["Strong association of lights with graveyards and lonely roads", "Tradition of 'leading' travellers"]
+      },
+      {
+        "name": "Fairy lights",
+        "description": "The lights are fairies, pixies, or hinkypunks playing pranks on travellers and luring them off safe paths.",
+        "proponents": ["British and Irish folk traditions"],
+        "evidence_cited": ["Local traditions naming the lights 'pixy-light' or 'hinkypunk'", "Recurring 'lure off the path' motif"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Marsh-gas combustion (methane / phosphine / diphosphane)",
+        "description": "Spontaneous ignition of methane (CH₄), aided by traces of self-igniting phosphine (PH₃) and diphosphane (P₂H₄) released by anaerobic decay of organic matter, produces low, flickering flames.",
+        "proponents": ["Alessandro Volta", "Louis Blesson", "Luigi Garlaschelli & Paolo Boschetti"],
+        "evidence_cited": ["Volta's 1776 hypothesis", "Blesson's 1832–33 field experiments", "Garlaschelli & Boschetti's 2008 lab reproduction"]
+      },
+      {
+        "name": "Cold-flame luminescence",
+        "description": "Some sightings are attributable to 'cold flames' — luminescent pre-combustion halos that occur when certain compounds are heated to just below ignition.",
+        "proponents": ["Alan A. Mills"],
+        "evidence_cited": ["Mills's c. 2000 publications"]
+      },
+      {
+        "name": "Microlightning ignition",
+        "description": "Recent work suggests micro-scale electrical discharges between gas microbubbles may provide the ignition spark for marsh-gas combustion.",
+        "proponents": ["Xia et al."],
+        "evidence_cited": ["Xia et al., 2025, PNAS"]
+      },
+      {
+        "name": "Bioluminescence / fungal explanations",
+        "description": "A subset of nocturnal wetland lights may instead be bioluminescent fungi (e.g. Armillaria, foxfire) on rotting wood.",
+        "proponents": ["Folklorists and mycologists"],
+        "evidence_cited": ["Documented bioluminescent fungi in temperate forests"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Misperception (planets, headlights, fireflies)",
+        "description": "Many modern reports of anomalous wetland lights can be explained by Venus near the horizon, distant car headlights, fireflies in mass, or refraction effects.",
+        "proponents": ["General skeptical literature"],
+        "evidence_cited": ["Investigation of the Marfa Lights identifying car headlights as a major source", "Decline of will-o'-the-wisp sightings with the spread of electric lighting"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "British 'will-o'-the-wisp', 'jack-o'-lantern', 'hinkypunk', 'friar's lantern'",
+        "Welsh 'corpse candles' (canwyll corff)",
+        "German 'Irrlicht'",
+        "French and French-Canadian 'feu follet'",
+        "Bengali 'aleya'",
+        "Kutch 'chir batti'",
+        "Australian 'Min Min light'"
+      ],
+      "stories": [
+        "The mythic figure 'Will' or 'Jack' carrying a torch as eternal punishment",
+        "Travellers led into bogs and drowned by the lights",
+        "Welsh 'corpse candles' foretelling deaths",
+        "The carved jack-o'-lantern's origin in protection against ignis fatuus and wandering spirits"
+      ],
+      "beliefs": "Folk traditions almost universally treat the lights as warnings or lures: they should not be followed, and travellers should keep to known paths. In some cases the lights mark the location of buried treasure but only at the cost of the seeker's life or soul."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "Goethe — Faust references to ignis fatuus",
+        "Bram Stoker — Dracula (will-o'-the-wisps over the Borgo Pass)",
+        "Hans Christian Andersen — 'The Will-o'-the-Wisps Are in Town' (1865)",
+        "J. K. Rowling — Harry Potter series (hinkypunks)",
+        "Numerous Victorian ghost-story collections"
+      ],
+      "film_tv": [
+        "Brave (Pixar, 2012) — central use of the will-o'-the-wisps motif",
+        "Various Studio Ghibli works featuring drifting nocturnal lights"
+      ],
+      "games": [
+        "Dungeons & Dragons — 'will-o'-wisp' as a recurring monster from 1977",
+        "Pokémon — the move 'Will-O-Wisp' and ghost-type lore",
+        "World of Warcraft, The Witcher, and many fantasy games feature wisp creatures"
+      ],
+      "music": [],
+      "other": [
+        "The North American jack-o'-lantern Halloween tradition is etymologically tied to ignis fatuus folklore"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Alessandro Volta", "affiliation": "University of Pavia (physics)", "contribution": "1776 electrical-ignition hypothesis for ignis fatuus", "period": "1776" },
+      { "name": "Major Louis Blesson", "affiliation": "Prussian military engineer", "contribution": "1832–33 field experiments confirming combustion origins", "period": "1832–1833" },
+      { "name": "Alan A. Mills", "affiliation": "University of Leicester (geology)", "contribution": "'Cold flame' hypothesis for ignis fatuus", "period": "c. 2000" },
+      { "name": "Luigi Garlaschelli", "affiliation": "University of Pavia (chemistry); CICAP", "contribution": "2008 laboratory reproduction of glowing phosphine flames", "period": "2008" },
+      { "name": "Xia et al.", "affiliation": "Authors of 2025 PNAS paper", "contribution": "Proposed 'microlightning' ignition mechanism for marsh gases", "period": "2025" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Continuing atmospheric-chemistry work on marsh-gas ignition; field investigations of regional anomalous-light cases (Min Min, Hessdalen, Marfa)."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-willowisp", "type": "website", "title": "Will-o'-the-wisp — Wikipedia", "url": "https://en.wikipedia.org/wiki/Will-o%27-the-wisp", "accessed": "2026-05-07" },
+    { "id": "andersen-1865", "type": "book", "title": "The Will-o'-the-Wisps Are in Town", "authors": ["Hans Christian Andersen"], "date": "1865" },
+    { "id": "garlaschelli-2008", "type": "paper", "title": "Reproduction of glowing flames from phosphine and air mixtures", "authors": ["Luigi Garlaschelli", "Paolo Boschetti"], "date": "2008" },
+    { "id": "xia-2025", "type": "paper", "title": "Microlightning between microbubbles as an ignition mechanism for marsh gases", "authors": ["Xia et al."], "publication": "Proceedings of the National Academy of Sciences", "date": "2025" }
+  ]
 }

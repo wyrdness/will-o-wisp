@@ -1,327 +1,204 @@
-# Will-o'-Wisp
+# Will-o'-the-Wisp
 
-> *"Foolish fires that dance across the marshes."*
+> A faint, drifting nocturnal light reported above bogs, marshes, and graveyards. Long woven into folklore as fairy lights, ghost candles, or treasure markers, and chiefly explained by modern science as the spontaneous combustion of swamp gases (methane, phosphine, diphosphane).
 
-[![API Version](https://img.shields.io/badge/api-v1.0.0-blue)]()
-[![Last Updated](https://img.shields.io/badge/updated-2026--01--14-green)]()
-[![Sightings](https://img.shields.io/badge/sightings-10000+-orange)]()
-[![Status](https://img.shields.io/badge/status-mostly--explained-brightgreen)]()
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-07-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-documented-blue)
 
 ---
-
 ## Quick Reference
 
 | Property | Value |
-|----------|-------|
+|---|---|
 | **ID** | `will-o-wisp` |
 | **Category** | ATMOSPHERIC_PHENOMENON |
-| **Classification** | Light phenomenon / Natural luminescence |
-| **First Recorded** | Ancient (folklore traditions) |
-| **Primary Region** | Worldwide (wetlands) |
-| **Status** | Mostly Explained (some cases unexplained) |
+| **Subcategory** | Anomalous nocturnal light |
+| **First recorded** | 1776 |
+| **Primary range** | Reported worldwide wherever organic-rich wetlands or bogs occur, with strong concentrations in the British Isles, north-western Europe, North America, the Indian subcontinent, and Australia |
+| **Status** | documented |
 
 ---
-
 ## Overview
 
-Will-o'-wisps are mysterious floating lights observed over bogs, swamps, marshes, and other wetlands at night. Described as hovering, flickering lights in blue, yellow, or green hues, these phenomena have been reported worldwide for centuries under various names: ignis fatuus (foolish fire), jack-o'-lantern, corpse candles, aleya, and many others.
-
-Historically, folklore claimed these lights led travelers astray into dangerous bogs, and they were variously attributed to fairies, lost souls, ghosts, or treasure markers. Modern science attributes most will-o'-wisps to the spontaneous ignition of methane and phosphine gases from decaying organic matter in marshes, a phenomenon known as "marsh gas." Other explanations include bioluminescence and St. Elmo's fire.
-
-While the marsh gas theory explains many sightings, some modern reports of anomalous lights in wetlands remain unexplained, keeping the phenomenon partially mysterious.
+Will-o'-the-wisp (Latin ignis fatuus, 'foolish fire') is the umbrella term for a class of pale, flickering lights reported to drift above wetlands at night. The phenomenon is attested across the British Isles, continental Europe, the Americas, India, and Australia under many regional names — jack-o'-lantern, friar's lantern, hinkypunk, Irrlicht, feu follet, aleya, chir batti, and the Australian Min Min light. In folklore the lights are widely interpreted as fairies, ghosts of unbaptised infants, the souls of the dead, or markers of buried treasure. They were said to lead unwary travellers off paths and into mires, drowning or stranding them. Scientific explanation begins with Alessandro Volta's 1776 proposal that natural electrical discharge could ignite methane (CH₄) released from rotting marsh organic matter; a sustained experimental literature (notably Major Louis Blesson's field work of 1832–33, and Alan A. Mills's 'cold flame' experiments c. 2000) supports a chemical-luminescence explanation involving methane in combination with the spontaneously flammable phosphorus compounds phosphine (PH₃) and diphosphane (P₂H₄). Sightings have become much rarer with the drainage of historic wetlands such as the English Fens, but anomalous lights with no obvious wetland source — including the Australian Min Min light and the Hessdalen lights of Norway — remain incompletely explained.
 
 ---
+## Names & Aliases
 
-## Etymology & Names
+| Name | Origin | Meaning |
+|---|---|---|
+| Ignis fatuus | Latin | 'Foolish fire' |
+| Jack-o'-Lantern | British Isles and North America |  |
+| Friar's Lantern | England |  |
+| Hinkypunk | South-west England |  |
+| Irrlicht | German / Germany |  |
+| Irrwisch | German / Germany |  |
+| Feu follet | French / France and French-speaking Canada |  |
+| Aleya | Bengali / Bengal (India / Bangladesh) |  |
+| Chir batti | Banni grasslands of Kutch, India |  |
+| Min Min light | Outback Australia |  |
+| Corpse candle | English / Wales / British Isles | Light foretelling a death |
 
-### Primary Name
-- **Will-o'-Wisp** — English folk name personifying the light as "Will with the wisp (torch)." A wisp refers to a handful of burning straw used as a torch.
+## Etymology
 
-### Alternative Names
-
-| Name | Language/Region | Meaning |
-|------|-----------------|---------|
-| Ignis Fatuus | Latin | "Foolish fire" |
-| Jack-o'-Lantern | England/Ireland | "Jack's lantern" |
-| Corpse Candles | Wales/England | Associated with death omens |
-| Spook Lights | North America | Ghost lights |
-| Aleya | India | Marsh ghost-light |
-| Chir Batti | Pakistan/India | Ghost light |
-| Hinkypunk | Southwest England | Regional variant |
-| Lyktgubbe | Scandinavia | "Lantern man" |
-| Irrlichter | Germany | "Wandering lights" |
-
----
-
-## Classification
-
-### Taxonomy
-```
-Category: ATMOSPHERIC_PHENOMENON
-├── Type: Light phenomenon
-├── Subtype: Natural luminescence
-└── Variant: Global
-```
-
-### Related Phenomena
-
-| Phenomenon | Relationship | Description |
-|------------|--------------|-------------|
-| [Ball Lightning](/ball-lightning) | Similar | Another unexplained atmospheric light phenomenon |
-| Ghost Lights | Similar | Mysterious lights seen in various locations |
-| UFOs | Confused with | Some UFO reports may be will-o'-wisps |
+- **Origin**: English; 'will' is a personal name (from a folkloric character 'Will of the Wisp') and 'wisp' is a bundle of straw or twigs used as a torch.
+- **Meaning**: Literally 'Will with the torch' — the spectral lantern-bearer of folklore. The Latin equivalent ignis fatuus means 'foolish/fool's fire'.
+- **First use**: English ignis fatuus attested from the 16th century; 'will-o'-the-wisp' attested in English from the 17th century.
 
 ---
+## Related Phenomena
 
-## Characteristics
+- [Min Min Light](../min-min-light/) — _regional_variant_: Australian outback drifting light
+- [Hessdalen Lights](../hessdalen-lights/) — _similar_: Norwegian valley light phenomenon, partially explained by ionised dust and natural batteries
+- [Marfa Lights](../marfa-lights/) — _similar_: West Texas anomalous lights
+- [St. Elmo's Fire](../st-elmos-fire/) — _related_: Atmospheric corona discharge with similar 'fool's fire' historical naming
+- [Fairy lights / corpse candles](../fairy-lights/) — _related_: Folkloric category encompassing similar lights in Welsh and Irish tradition
 
-### Physical Description
+---
+## Physical Description
 
-| Attribute | Description |
-|-----------|-------------|
-| **Size** | Varies from small flame-like to large glowing spheres |
-| **Coloration** | Blue, yellow, green, white, orange |
-| **Form** | Ethereal light without solid form |
+- **Coloration**: pale blue, yellow, yellow-green, white
+- **Morphology**: A small, diffuse source of cool light, usually compared to a candle or lantern flame.
 
-### Distinguishing Features
+### Features
 
 | Feature | Description | Frequency |
-|---------|-------------|-----------|
-| Floating appearance | Hovers above ground, typically over water or marshland | Always |
-| Flickering | Light flickers and dances, not steady | Common |
-| Movement | Appears to move or retreat when approached | Common |
-| Low altitude | Typically appears at low altitude over wetlands | Always |
+|---|---|---|
+| Faint flickering glow | Soft, low-intensity luminance; not bright enough to read by | always |
+| Hovering / drifting | Lights typically hover a short distance above the ground or water and drift slowly | always |
+| Apparent recession | Witnesses commonly describe the light retreating as they advance, an effect partially explained by changes in viewing geometry over uneven wetland | common |
+| Occurrence over wetland | Strongly clustered over bogs, marshes, river-meadows, and graveyards on still, damp nights | common |
 
-### Behavioral Patterns
+## Reported Abilities
 
-- **Activity Period**: Nocturnal
-- **Habitat Preference**: Bogs, swamps, marshes, wetlands, graveyards, moors
-- **Seasonal Patterns**: More common in summer/autumn when marsh gas production increases
-- **Behavior**: Appears to retreat when pursued; associated with decaying organic matter
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Self-ignition over wetland | Best-supported scientific account: spontaneous combustion of phosphine/diphosphane in air ignites methane released from decomposing organic matter | common | documented |
+| 'Cold flame' luminescence | Alan A. Mills (c. 2000) proposed pre-combustion 'cold flame' luminescence of certain organic compounds as an alternative or complementary mechanism | occasional | documented |
+| Apparent intelligent retreat | Folkloric attribute of leading travellers astray; partly explicable as parallax against featureless terrain | common | folklore |
 
----
+## Behavior
 
-## Geographic Distribution
-
-### Primary Range
-
-Worldwide phenomenon reported across all continents with wetlands. Universal occurrence in marshy, boggy environments.
-
-### Notable Hotspots
-
-| Location | Region | Notes |
-|----------|--------|-------|
-| English Fens | East Anglia, UK | Traditional will-o'-wisp territory with extensive folklore |
-| Scottish Moors | Scotland, UK | Numerous historical accounts |
-| Banni Grasslands | India/Pakistan | Known for "chir batti" lights |
-| North American Swamps | USA | Ongoing reports as "spook lights" |
+- **Activity**: nocturnal
+- **Disposition**: neutral
+- **Social structure**: solitary
+- **Habitat**: peat bogs, marshes and swamps, wet meadows and river floodplains, graveyards and disturbed ground, still, damp, windless nights
+- **Diet**: Not applicable
 
 ---
+## Distribution
 
+Reported worldwide wherever organic-rich wetlands or bogs occur, with strong concentrations in the British Isles, north-western Europe, North America, the Indian subcontinent, and Australia.
+
+### Hotspots
+
+| Location | Region | Sightings | Peak |
+|---|---|---|---|
+| English Fens (historic) | East of England, United Kingdom |  | Pre-19th century, before extensive drainage |
+| Banni grasslands | Kutch, Gujarat, India |  | Ongoing |
+| Min Min country | Outback Queensland, Australia |  | Late 19th century–present |
+
+---
 ## Historical Timeline
 
-### Origins
-
-Universal phenomenon recognized across cultures with local interpretations. Ancient folklore and historical texts from multiple cultures reference mysterious marsh lights.
-
-### Key Events
-
 | Date | Event | Significance |
-|------|-------|--------------|
-| Ancient | Folklore traditions established | Various cultures develop explanations for marsh lights |
-| Medieval | European documentation | Extensive folklore in British Isles about ignis fatuus |
-| 1596 | Ludwig Lavater's writings | Early systematic documentation |
-| 1730s | Marsh gas theory proposed | Scientists begin attributing lights to natural gas combustion |
-| 1980s-present | Modern research | Detailed studies of marsh gas, bioluminescence, and natural explanations |
-
-### Modern Era
-
-While marsh gas theory explains most historical will-o'-wisp reports, the phenomenon is still occasionally observed. Modern sightings are investigated using scientific methods, and most are attributed to natural causes, though some unexplained cases persist.
-
----
+|---|---|---|
+| 1776 | Alessandro Volta proposes that ignis fatuus is the result of natural electrical discharge igniting methane from decaying marsh material | Foundational scientific hypothesis |
+| 1832 | Major Louis Blesson begins systematic field experiments on ignis fatuus, confirming gas-ignition origins | First sustained experimental field study |
+| 2000 | Alan A. Mills publishes the 'cold flame' hypothesis: pre-combustion luminescent halos at sub-ignition temperatures | Refinement of the chemistry beyond simple methane combustion |
+| 2008 | Luigi Garlaschelli and Paolo Boschetti reproduce glowing flames in the laboratory by mixing phosphine with air | Strong experimental support for phosphine-ignition models |
+| 2025 | Xia et al. publish a study in PNAS proposing 'microlightning' between microbubbles as a candidate ignition mechanism for marsh gases | Most recent peer-reviewed contribution to the chemistry |
 
 ## Evidence
 
-### Physical Evidence
+### Documentary
 
-| Type | Description | Status |
-|------|-------------|--------|
-| Marsh gas samples | Methane and phosphine detected in wetlands | Verified |
-| Chemical analysis | Confirms presence of combustible gases | Verified |
-
-### Photographic Evidence
-
-Modern photographs of marsh lights exist, though many are lens flares or other artifacts. Some photographs do capture genuine atmospheric phenomena.
+| Name | Date | Description | Status |
+|---|---|---|---|
+| Volta's electrical-ignition hypothesis (1776) | 1776 | Alessandro Volta's foundational hypothesis that natural electrical discharge ignites methane in marshes. | verified |
+| Blesson field experiments (1832–33) | 1832 | Major Louis Blesson's systematic 1832–33 field experiments confirming gas-ignition origins for ignis fatuus. | verified |
+| Mills 'cold flame' hypothesis (2000) | 2000 | Alan A. Mills's proposal that 'cold flame' pre-combustion luminescence may explain a subset of will-o'-the-wisp sightings. | disputed |
+| Garlaschelli & Boschetti phosphine experiments (2008) | 2008 | Laboratory reproduction of glowing phosphine-air flames consistent with classic ignis fatuus reports. | verified |
+| Xia et al., 'Microlightning' ignition (PNAS, 2025) | 2025 | Proposed mechanism in which microscale lightning between gas microbubbles ignites marsh gas plumes. | verified |
 
 ---
-
 ## Theories & Explanations
 
-### Scientific Explanations (Accepted)
+### Paranormal / Cryptozoological
 
-1. **Marsh Gas Combustion** ⭐ *Primary Explanation*
-   Spontaneous ignition of methane and phosphine gases from decaying organic matter in wetlands. Chemical analysis confirms presence of combustible gases. Laboratory reproduction has demonstrated the phenomenon.
+**Spirits of the dead / corpse candles** _(Folk traditions across the British Isles, Slavic Europe, and Latin America)_
 
-2. **Bioluminescence**
-   Light-producing organisms such as luminescent fungi, bacteria, or insects in wetland environments.
+The lights are spirits of the unbaptised dead, recently departed souls, or omens of impending death; in Welsh folklore they are 'corpse candles'.
 
-3. **St. Elmo's Fire**
-   Electrical discharge phenomenon occurring in humid environments with atmospheric electrical activity.
+**Fairy lights** _(British and Irish folk traditions)_
 
-4. **Chemiluminescence**
-   Chemical reactions in marshes producing light without significant heat.
+The lights are fairies, pixies, or hinkypunks playing pranks on travellers and luring them off safe paths.
 
-### Folklore Explanations
+### Scientific
 
-1. **Fairies/Nature Spirits**
-   Traditional belief that lights are fairies or nature spirits leading travelers astray into dangerous bogs.
+**Marsh-gas combustion (methane / phosphine / diphosphane)** _(Alessandro Volta, Louis Blesson, Luigi Garlaschelli & Paolo Boschetti)_
 
-2. **Lost Souls**
-   Spirits of the dead unable to find rest, wandering the marshes.
+Spontaneous ignition of methane (CH₄), aided by traces of self-igniting phosphine (PH₃) and diphosphane (P₂H₄) released by anaerobic decay of organic matter, produces low, flickering flames.
 
-3. **Treasure Markers**
-   Folk belief that lights indicate locations of buried treasure.
+**Cold-flame luminescence** _(Alan A. Mills)_
 
-### Skeptical Explanations
+Some sightings are attributable to 'cold flames' — luminescent pre-combustion halos that occur when certain compounds are heated to just below ignition.
 
-1. **Misidentification**
-   Distant lights from human sources (vehicles, buildings) misidentified in pre-industrial times.
+**Microlightning ignition** _(Xia et al.)_
 
----
+Recent work suggests micro-scale electrical discharges between gas microbubbles may provide the ignition spark for marsh-gas combustion.
 
-## Cultural Significance
+**Bioluminescence / fungal explanations** _(Folklorists and mycologists)_
 
-### Folklore Traditions
+A subset of nocturnal wetland lights may instead be bioluminescent fungi (e.g. Armillaria, foxfire) on rotting wood.
 
-**British Isles**:
-- Fairies or malevolent spirits
-- **Stingy Jack**: Irish legend of Jack condemned to wander with a burning coal in a turnip (origin of jack-o'-lantern)
-- **Corpse Candles**: Welsh tradition viewing lights as death omens
-- **Will the Smith**: Wicked blacksmith cursed to haunt marshes
+### Skeptical
 
-**Continental Europe**:
-- German *Irrlichter* (wandering lights)
-- Scandinavian *Lyktgubbe* (lantern man)
+**Misperception (planets, headlights, fireflies)** _(General skeptical literature)_
 
-**Asia**:
-- Indian/Pakistani *Aleya* and *Chir Batti* as marsh ghosts
-- Southeast Asian folklore traditions
+Many modern reports of anomalous wetland lights can be explained by Venus near the horizon, distant car headlights, fireflies in mass, or refraction effects.
 
-### Cultural Impact
 
-Across cultures, will-o'-wisps were seen as:
-- **Dangerous**: Leading travelers to their deaths
-- **Deceptive**: Malevolent or trickster spirits
-- **Omens**: Predicting death or misfortune
-- **Helpful** (rare): Occasionally guiding lost travelers
+## Popular Culture
 
-### Popular Culture
+**Literature**: Goethe — Faust references to ignis fatuus; Bram Stoker — Dracula (will-o'-the-wisps over the Borgo Pass); Hans Christian Andersen — 'The Will-o'-the-Wisps Are in Town' (1865); J. K. Rowling — Harry Potter series (hinkypunks); Numerous Victorian ghost-story collections
 
-**Literature**:
-- Numerous fantasy novels
-- Gothic literature
-- Folklore collections
+**Film / TV**: Brave (Pixar, 2012) — central use of the will-o'-the-wisps motif; Various Studio Ghibli works featuring drifting nocturnal lights
 
-**Film/TV**:
-- Disney's *Brave* (2012) — featured prominently
-- Various fantasy and horror films
+**Games**: Dungeons & Dragons — 'will-o'-wisp' as a recurring monster from 1977; Pokémon — the move 'Will-O-Wisp' and ghost-type lore; World of Warcraft, The Witcher, and many fantasy games feature wisp creatures
 
-**Games**:
-- Dungeons & Dragons (monster type)
-- World of Warcraft
-- Numerous fantasy RPGs
-
-**Other**:
-- Halloween decorations
-- Fantasy art
-- Jack-o'-lantern tradition (evolved from Irish folklore)
+**Other**: The North American jack-o'-lantern Halloween tradition is etymologically tied to ignis fatuus folklore
 
 ---
+## Research
 
-## Scientific Understanding
+### Researchers
 
-### Marsh Gas Theory
+| Name | Affiliation | Contribution | Period |
+|---|---|---|---|
+| Alessandro Volta | University of Pavia (physics) | 1776 electrical-ignition hypothesis for ignis fatuus | 1776 |
+| Major Louis Blesson | Prussian military engineer | 1832–33 field experiments confirming combustion origins | 1832–1833 |
+| Alan A. Mills | University of Leicester (geology) | 'Cold flame' hypothesis for ignis fatuus | c. 2000 |
+| Luigi Garlaschelli | University of Pavia (chemistry); CICAP | 2008 laboratory reproduction of glowing phosphine flames | 2008 |
+| Xia et al. | Authors of 2025 PNAS paper | Proposed 'microlightning' ignition mechanism for marsh gases | 2025 |
 
-**Mechanism**:
-1. Organic matter decays in oxygen-poor wetlands
-2. Produces methane (CH₄) and phosphine (PH₃) gases
-3. Phosphine can spontaneously ignite in air
-4. Ignites methane, creating visible flame
-5. Gases bubble up intermittently, creating dancing light effect
-
-**Evidence**:
-- Chemical analysis confirms gas presence in wetlands
-- Laboratory reproduction of phenomenon
-- Correlation between sightings and wetland environments
-- Seasonal patterns match gas production
-
-### Unexplained Cases
-
-While marsh gas explains most historical reports, some characteristics remain puzzling:
-- Lights appearing to intelligently evade pursuers
-- Sightings in areas without significant marsh gas
-- Some modern reports with unusual characteristics
-
-**Status**: Mostly explained, with some anomalous cases still investigated.
+Continuing atmospheric-chemistry work on marsh-gas ignition; field investigations of regional anomalous-light cases (Min Min, Hessdalen, Marfa).
 
 ---
+## Sources
 
-## Relationship to Other Phenomena
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
 
-- **Ball Lightning**: Similar mysterious atmospheric light phenomenon
-- **UFOs**: Some early UFO reports may have been will-o'-wisps
-- **Ghost Lights**: Overlapping category of unexplained lights
-- **Bioluminescence**: Natural explanation for some cases
 
----
+## How to Report a Sighting
 
-## Research & Investigation
-
-Atmospheric scientists continue to study natural light phenomena in wetland environments. Most modern research focuses on:
-- Chemical composition of marsh gases
-- Conditions required for spontaneous ignition
-- Bioluminescent organisms in wetlands
-- Atmospheric electrical phenomena
-
-Some unexplained modern reports are still investigated.
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
 
 ---
-
-## API Reference
-
-Machine-readable data is available in [`api.json`](api.json).
-
-### Direct Access
-
-```
-Raw JSON: https://raw.githubusercontent.com/wyrdness/will-o-wisp/main/api.json
-```
-
----
-
-## Sources & References
-
-See [SOURCES.md](SOURCES.md) for complete bibliography.
-
-### Primary Sources
-
-- Minnaert, M. (1993). *Light and Color in the Outdoors*. Springer.
-- Various folklore collections from British Isles, India, and other regions
-- Scientific journals on atmospheric phenomena
-
----
-
 ## License
 
-- **Content**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Data**: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
 
 ---
-
-<div align="center">
-
-*Part of the [Wyrdness](https://github.com/wyrdness) Paranormal Archive*
-
-[Report Sighting](../../issues/new?template=sighting_report.yml) • [Suggest Correction](../../issues/new?template=correction.yml) • [Full API](api.json)
-
-</div>
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._
